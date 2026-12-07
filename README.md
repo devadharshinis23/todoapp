@@ -4,7 +4,7 @@ A task manager built with TypeScript and Vite. Tasks are saved in the browser, a
 
 I built it to practice core front-end concepts: TypeScript, async code, DOM handling, browser storage, caching and accessibility.
 
-<!-- Live demo: add the link here after deployment -->
+<!-- Live demo: https://guileless-frangollo-bed475.netlify.app-->
 
 ## Features
 
