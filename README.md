@@ -103,4 +103,5 @@ offline-tasks/
 ## Author
 
 Devadharshini Senthilkumar
-GitHub: [@YOUR-USERNAME](https://github.com/YOUR-USERNAME)
+GitHub: https://github.com/devadharshini23
+
