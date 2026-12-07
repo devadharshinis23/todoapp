@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#4f46e5" />
+  <link rel="manifest" href="/manifest.json" />
+  <title>OfflineTasks</title>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <header>
+    <h1>OfflineTasks</h1>
+    <div class="theme-toggle">
+      <span aria-hidden="true">☀️</span>
+      <button id="theme-btn" class="switch" type="button" role="switch"
+              aria-checked="false" aria-label="Dark mode">
+        <span class="knob"></span>
+      </button>
+      <span aria-hidden="true">🌙</span>
+    </div>
+  </header>
+
+  <main id="main">
+    <p id="quote" aria-live="polite">Loading quote…</p>
+
+    <form id="task-form">
+      <label for="task-input">New task</label>
+      <input id="task-input" type="text" required autocomplete="off" />
+      <button type="submit">Add</button>
+    </form>
+
+    <label for="search">Search tasks</label>
+    <input id="search" type="search" />
+
+    <ul id="task-list"></ul>
+    <p id="status" role="status" class="sr-only"></p>
+  </main>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
